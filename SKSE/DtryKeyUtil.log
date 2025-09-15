@@ -1,0 +1,16 @@
+[21:42:56](main.cpp): DtryKeyUtil v1.0.0 loaded
+[21:43:49](main.cpp): SKSEMsgInterface: dataLoaded
+[21:43:49](settings.cpp): Reading plugin settings...
+[21:43:49](settings.cpp): ...done
+[21:43:49](movementInputTracer.cpp): loading movement trace spells...
+[21:43:49](movementInputTracer.cpp): ...done
+[21:43:49](inputTracer.cpp): Loading custom input trace configurations...
+[21:43:49](inputTracer.cpp): Loading from Data\SKSE\Plugins\dtryKeyUtil\config\custom\Dodge.ini
+[21:43:49](inputTracer.cpp): 18|0XA12|RFAB_Dodge.esp
+[21:43:49](utils.h): Error: invalid form. formID: 0XA12, plugin: RFAB_Dodge.esp
+[21:43:49](inputTracer.cpp): 257|0XA12|RFAB_Dodge.esp
+[21:43:49](utils.h): Error: invalid form. formID: 0XA12, plugin: RFAB_Dodge.esp
+[21:43:49](inputTracer.cpp): Loading from Data\SKSE\Plugins\dtryKeyUtil\config\custom\example.ini
+[21:43:49](inputTracer.cpp): 18|0xA11|Stances - RFAB_Dodge.esp
+[21:43:49](utils.h): Error: invalid form. formID: 0xA11, plugin: Stances - RFAB_Dodge.esp
+[21:43:49](inputTracer.cpp): ..done; loaded 2 ini configs.

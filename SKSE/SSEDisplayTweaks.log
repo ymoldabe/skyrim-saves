@@ -1,0 +1,63 @@
+SSEDisplayTweaks version 0.5.7b (runtime 1.5.97.0)
+[Events] Installed event hooks
+[Events] Registering SKSE message listener..
+[Events] OK
+[Dispatcher] Initializing: Input
+[Dispatcher] Initializing: Render
+[Render] Fullscreen: Using game setting (bFull Screen): 1
+[Render] Borderless: Using game setting (bBorderless): 1
+[Render] Framerate limit (game): 240
+[Render] Framerate limit (Loading screen): 60 (VSync off: false)
+[Render] Refresh rate patch applied (max 240 Hz)
+[Render] Framerate limiter installed, mode: pre
+[Render] [Patch] [IDXGISwapChain::ResizeTarget] Writing..
+[Render] [Patch] [IDXGISwapChain::ResizeTarget] OK
+[Render] [Patch] [IDXGISwapChain::ResizeBuffers] Writing..
+[Render] [Patch] [IDXGISwapChain::ResizeBuffers] OK
+[Dispatcher] Initializing: OSD
+[Dispatcher] Initializing: HAVOK
+[Dispatcher] Initializing: Window
+[Window] Ghosting disabled
+[Window] Cursor locking enabled
+[Dispatcher] Initializing: Controls
+[Controls] [Patch] [ThirdPersonMovementFix] Writing..
+[Controls] [Patch] [ThirdPersonMovementFix] OK
+[Controls] [Patch] [SittingHorizontalLookSensitivityFix] Writing..
+[Controls] [Patch] [SittingHorizontalLookSensitivityFix] OK
+[Controls] [Patch] [MapMoveKeyboardSpeedFix] Writing..
+[Controls] [Patch] [MapMoveKeyboardSpeedFix] OK
+[Controls] [Patch] [AutoVanityCameraSpeedFix] Writing..
+[Controls] [Patch] [AutoVanityCameraSpeedFix] OK
+[Controls] [Patch] [DialogueLookSpeedFix] Writing..
+[Controls] [Patch] [DialogueLookSpeedFix] OK
+[Controls] [Patch] [GamepadCursorSpeedFix] Writing..
+[Controls] [Patch] [GamepadCursorSpeedFix] OK
+[Controls] [Patch] [LockpickRotationSpeedFix] Writing..
+[Controls] [Patch] [LockpickRotationSpeedFix] OK
+[Controls] [Patch] [FreeCameraVerticalSensitivityFix] Writing..
+[Controls] [Patch] [FreeCameraVerticalSensitivityFix] OK
+[Controls] [Patch] [FreeCameraMovementSpeedFix (forward/back)] Writing..
+[Controls] [Patch] [FreeCameraMovementSpeedFix (forward/back)] OK
+[Controls] [Patch] [FreeCameraMovementSpeedFix (up/down)] Writing..
+[Controls] [Patch] [FreeCameraMovementSpeedFix (up/down)] OK
+[Dispatcher] Initializing: Miscellaneous
+[Miscellaneous] Disabling processing of missing plugin INIs
+[Miscellaneous] BranchTrampoline::Write6Call 7FF6623A97E6 -> 7FF8C2EBBDC0
+[Miscellaneous] 1 hook(s) installed
+[Miscellaneous] Actor fade patch applied
+[Dispatcher] Initializing: Papyrus
+[Papyrus] Actor.SetExpressionOverride patch applied
+[Render] [Patch] [IDXGISwapChain::Present] Writing..
+[Render] [Patch] [IDXGISwapChain::Present] OK
+[Render] Installed present hook (pre:1 post:0)
+[Dispatcher] 8 driver(s) initialized
+[Trampoline] branch: 240/360, codegen: 710/1024
+[SKSEPlugin_Load] db load: 134.892 ms, init: 19.490 ms, db unload: 4.638 ms [778674 record(s)]
+[Window] [0xE065C] Message hook installed
+[Window] [0xE065C] Window created [Skyrim Special Edition] (0,0,1920,1080)
+[Render] [D3D] Requesting mode: 1920x1080@99 | VSync: 1 | Windowed: 0
+[Render] [D3D] SwapEffect: discard | SwapBufferCount: 2 | Tearing: 0 | Flags: 0x00000002
+[Render] [D3D] Windowed hardware composition support: yes
+[HAVOK] (DYNAMIC) fMaxTime=0.00416667-0.0166667 fMaxTimeComplexOffset=30 (Max FPS = 240)
+<WARNING> [Render] D3D11CreateDeviceAndSwapChain returned status: 0x87A0001
+[Events] Added menu event sink

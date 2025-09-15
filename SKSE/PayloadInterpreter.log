@@ -1,0 +1,18 @@
+main.cpp(116): [info] PayloadInterpreter v1-0-0-0
+PayloadInterpreter.cpp(10): [info] Loading predefined payload instructions...
+PayloadInterpreter.cpp(14): [info] Loading from Data/SKSE/PayloadInterpreter/Config\Socerer.ini
+PayloadInterpreter.cpp(58): [info] @CAST|0XA0F|RFAB_Dodge.esp|5|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $Sorcerer_B
+PayloadInterpreter.cpp(58): [info] @CAST|0XA10|RFAB_Dodge.esp|5|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $Sorcerer_C
+PayloadInterpreter.cpp(58): [info] @CAST|0XA0E|RFAB_Dodge.esp|5|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $Sorcerer_F
+PayloadInterpreter.cpp(58): [info] @CAST|0XA0D|RFAB_Dodge.esp|5|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $Sorcerer_L
+PayloadInterpreter.cpp(58): [info] @CAST|0XA0C|RFAB_Dodge.esp|5|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $Sorcerer_M
+PayloadInterpreter.cpp(58): [info] @CAST|0XA0B|RFAB_Dodge.esp|5|1|0|0|0|0|0|0|0
+PayloadInterpreter.cpp(61): [info] mapping loaded for $Sorcerer_S
+PayloadInterpreter.cpp(20): [info] Predefined instructions loaded.
+hooks.h(12): [info] Installing animation event hook...
+hooks.h(18): [info] ...animation event hook installed

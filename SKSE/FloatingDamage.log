@@ -1,0 +1,61 @@
+FloatingDamage
+FloatingDamage Loaded
+FixIsInMenu : invalid argument
+   invalid stoi argument
+Settings
+   name  =  $EverywhereMediumFont
+   blockstring  =  БЛОК
+   singledamagefront  =  
+   singledamageback  =  
+   healthhealfront  =  
+   timedamagefront  =  
+   timedamageback  =  
+   sneakstring  =  СКРЫТНО
+   criticalstring  =  КРИТ
+   healthhealback  =  
+   magickadamagefront  =  
+   magickadamageback  =  
+   magickahealfront  =  
+   magickahealback  =  
+   staminadamagefront  =  
+   staminadamageback  =  
+   staminahealfront  =  
+   staminahealback  =  
+   enableplayer  =  1
+   hideregen  =  1
+   size  =  24
+   hidenolos  =  0
+   enableblock  =  0
+   alpha  =  75
+   blocksize  =  18
+   displaydispersion  =  1
+   onlyhostile  =  1
+   sneaksize  =  18
+   criticalsize  =  18
+   hostilesingledamage  =  16777215
+   healthheal  =  65280
+   hostiletimedamage  =  16766720
+   followersingledamage  =  16711680
+   staminadamage  =  32768
+   followertimedamage  =  8388736
+   block  =  16747520
+   sneak  =  16747520
+   timedamageinterval  =  60
+   critical  =  16747520
+   nearradius  =  2000
+   magickadamage  =  255
+   positionx  =  50
+   magickaheal  =  16711935
+   staminaheal  =  65535
+   enablemagicka  =  0
+   positiony  =  75
+   minheal  =  5
+   damagedisplaymode  =  0
+   healdisplaymode  =  0
+   timedamagedifference  =  3
+   enablesneak  =  0
+   enablecritical  =  0
+   enablehealth  =  2
+   enablestamina  =  0
+   farradius  =  3000
+   listupdatetime  =  300

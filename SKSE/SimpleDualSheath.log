@@ -1,0 +1,10 @@
+Initializing SimpleDualSheath version 1.5.6 (runtime 1.5.97.0)
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_WeaponObjects_Attach] Writing..
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_WeaponObjects_Attach] OK
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_SCB_Get] Writing..
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_SCB_Get] OK
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_SCB_Attach] Writing..
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_SCB_Attach] OK
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_SCB_Detach] Writing..
+[EngineExtensions] [Patch] [SDS::EngineExtensions::Patch_SCB_Detach] OK
+Loaded, trampolines: branch:[72/160] codegen:[381/720]

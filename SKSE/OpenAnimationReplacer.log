@@ -1,0 +1,48 @@
+[2025-09-14 21:42:59.668] [info] [8460] [main.cpp:125] OpenAnimationReplacer v2-3-6-0
+[2025-09-14 21:42:59.668] [info] [8460] [Settings.cpp:158] Reading .ini...
+[2025-09-14 21:42:59.680] [info] [8460] [Settings.cpp:160] ...success
+[2025-09-14 21:43:02.813] [info] [8460] [main.cpp:176] OpenAnimationReplacer::RequestPluginAPI_Conditions called, InterfaceVersion 2 (Plugin name: OpenAnimationReplacer-IEDConditionExtensions, version: 1.0.2.0
+[2025-09-14 21:43:02.813] [info] [8460] [main.cpp:183] OpenAnimationReplacer::RequestPluginAPI_Conditions returned the API singleton
+[2025-09-14 21:43:02.813] [warning] [8460] [Interfaces.cpp:272] Failed to dispatch message to MergeMapper
+[2025-09-14 21:43:02.813] [info] [8460] [main.cpp:32] MergeMapper not detected
+[2025-09-14 21:43:02.813] [info] [8460] [OpenAnimationReplacer.cpp:782] Initializing condition factories...
+[2025-09-14 21:43:02.813] [info] [8460] [OpenAnimationReplacer.cpp:933] Condition factories initialized.
+[2025-09-14 21:43:49.567] [info] [2524] [OpenAnimationReplacer.cpp:480] Creating replacer mods...
+[2025-09-14 21:43:49.567] [info] [2524] [OpenAnimationReplacer.cpp:496] Parsing data\meshes for replacer mods...
+[2025-09-14 21:43:54.460] [info] [2524] [OpenAnimationReplacer.cpp:498] Finished parsing data\meshes for replacer mods...
+[2025-09-14 21:43:54.460] [info] [2524] [OpenAnimationReplacer.cpp:508] Adding parsed replacer mods...
+[2025-09-14 21:43:54.465] [info] [2524] [OpenAnimationReplacer.cpp:513] Added parsed replacer mods.
+[2025-09-14 21:43:54.465] [info] [2524] [OpenAnimationReplacer.cpp:518] Adding parsed legacy replacer mods...
+[2025-09-14 21:43:54.466] [info] [2524] [OpenAnimationReplacer.cpp:525] Added parsed legacy replacer mods.
+[2025-09-14 21:43:54.466] [info] [2524] [OpenAnimationReplacer.cpp:535] Time spent creating replacer mods:
+[2025-09-14 21:43:54.466] [info] [2524] [OpenAnimationReplacer.cpp:536]   Parsing: 4893ms
+[2025-09-14 21:43:54.466] [info] [2524] [OpenAnimationReplacer.cpp:537]   Adding mods: 4ms
+[2025-09-14 21:43:54.466] [info] [2524] [OpenAnimationReplacer.cpp:538]   Adding legacy mods: 1ms
+[2025-09-14 21:43:54.466] [info] [2524] [OpenAnimationReplacer.cpp:539]   Checking for problems: 0ms
+[2025-09-14 21:43:54.466] [info] [2524] [OpenAnimationReplacer.cpp:540]   Total: 4899ms
+[2025-09-14 21:43:54.650] [info] [2524] [OpenAnimationReplacer.cpp:549] Creating replacement animations for Actors\Character\...
+[2025-09-14 21:43:54.666] [info] [2524] [ReplacerMods.cpp:1163] original animation Animations\1HM_Unequip.hkx will be treated as interruptible because there are interruptible potential replacements
+[2025-09-14 21:43:54.666] [info] [2524] [ReplacerMods.cpp:1163] original animation Animations\1HM_Equip.hkx will be treated as interruptible because there are interruptible potential replacements
+[2025-09-14 21:43:54.666] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\DodgeBack.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.667] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\DodgeLeft.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.667] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\DodgeRight.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.667] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\SneakRun_ForwardRoll.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.670] [info] [2524] [OpenAnimationReplacer.cpp:606] Filtered out 217 duplicate animations in project DefaultMale
+[2025-09-14 21:43:54.670] [info] [2524] [OpenAnimationReplacer.cpp:611] Time spent creating replacement animations for Actors\Character\:
+[2025-09-14 21:43:54.670] [info] [2524] [OpenAnimationReplacer.cpp:612]   Parsing: 16ms
+[2025-09-14 21:43:54.670] [info] [2524] [OpenAnimationReplacer.cpp:613]   Updating animations in submods: 3ms
+[2025-09-14 21:43:54.670] [info] [2524] [OpenAnimationReplacer.cpp:614]   Initializing replacment animations: 0ms
+[2025-09-14 21:43:54.670] [info] [2524] [OpenAnimationReplacer.cpp:615]   Total: 19ms
+[2025-09-14 21:43:54.945] [info] [2524] [OpenAnimationReplacer.cpp:549] Creating replacement animations for Actors\Character\...
+[2025-09-14 21:43:54.962] [info] [2524] [ReplacerMods.cpp:1163] original animation Animations\1HM_Unequip.hkx will be treated as interruptible because there are interruptible potential replacements
+[2025-09-14 21:43:54.962] [info] [2524] [ReplacerMods.cpp:1163] original animation Animations\1HM_Equip.hkx will be treated as interruptible because there are interruptible potential replacements
+[2025-09-14 21:43:54.962] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\DodgeBack.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.962] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\DodgeLeft.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.962] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\DodgeRight.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.962] [info] [2524] [ReplacerMods.cpp:1180] original animation Animations\SneakRun_ForwardRoll.hkx will replace on echo because there are potential replacements that do
+[2025-09-14 21:43:54.969] [info] [2524] [OpenAnimationReplacer.cpp:606] Filtered out 216 duplicate animations in project DefaultFemale
+[2025-09-14 21:43:54.969] [info] [2524] [OpenAnimationReplacer.cpp:611] Time spent creating replacement animations for Actors\Character\:
+[2025-09-14 21:43:54.969] [info] [2524] [OpenAnimationReplacer.cpp:612]   Parsing: 17ms
+[2025-09-14 21:43:54.969] [info] [2524] [OpenAnimationReplacer.cpp:613]   Updating animations in submods: 7ms
+[2025-09-14 21:43:54.969] [info] [2524] [OpenAnimationReplacer.cpp:614]   Initializing replacment animations: 0ms
+[2025-09-14 21:43:54.969] [info] [2524] [OpenAnimationReplacer.cpp:615]   Total: 24ms

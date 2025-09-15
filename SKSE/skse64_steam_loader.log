@@ -1,0 +1,26 @@
+skse64 loader 02000140 (steam) 01DC25A75DE93CC7 6.2 (9200)
+loader base addr = 00007FF91AF70000
+exe base addr = 00007FF661DF0000
+found iat at 00007FF6632F98A8
+original thunk 00007FF950495A00
+patched iat
+HookMain: thread = 8460 retaddr = 00007FF66313B159
+runtimePath = G:\Games\The Elder Scrolls V Skyrim - Special Edition\SkyrimSE.exe
+dwSignature = FEEF04BD
+dwStrucVersion = 00010000
+dwFileVersionMS = 00010000
+dwFileVersionLS = 00000000
+dwProductVersionMS = 00010000
+dwProductVersionLS = 00000000
+dwFileFlagsMask = 00000017
+dwFileFlags = 00000000
+dwFileOS = 00000004
+dwFileType = 00000001
+dwFileSubtype = 00000000
+dwFileDateMS = 00000000
+dwFileDateLS = 00000000
+productVersionStr = 1.5.97.0
+version = 0001000500610000
+product name = TESV: Skyrim
+steam exe
+dll = G:\Games\The Elder Scrolls V Skyrim - Special Edition\\skse64_1_5_97.dll

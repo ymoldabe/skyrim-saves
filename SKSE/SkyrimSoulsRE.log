@@ -1,0 +1,8 @@
+main.cpp(106): [info] Messaging interface registration successful.
+main.cpp(115): [info] Settings loaded.
+main.cpp(118): [info] Hooks installed.
+main.cpp(120): [info] Skyrim Souls RE loaded.
+main.cpp(19): [info] SSE Engine Fixes detected.
+main.cpp(37): [info] Dialogue Movement Enabler not detected. Disabling compatibility.
+ContainerMenuEx.cpp(279): [info] Reading translations from Interface\Translate_RUSSIAN.txt
+ContainerMenuEx.cpp(357): [info] Reading translations finished.

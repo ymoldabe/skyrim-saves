@@ -1,0 +1,15 @@
+[STARTUP] Ultimate Combat 3 - 64 bit
+[STARTUP] UC ESP UltimateCombat.esp found, loading UC hooks
+[STARTUP] Hooking Character_IAnimationGraphManagerHolder_Unk1 in vtbl
+[STARTUP] Patched
+[STARTUP] Hooking PlayerCharacter_IAnimationGraphManagerHolder_Unk1 in vtbl
+[STARTUP] Patched
+[STARTUP] Hooking OnProjectileHit function
+[STARTUP] Patched
+[STARTUP] Registering combat event listener
+[STARTUP] Registered
+[STARTUP] Hooking ShouldAttackKill
+[STARTUP] Patched
+[STARTUP] Registering UCPapyrus Functions
+[STARTUP] Done
+[STARTUP] Loaded succesfully, have fun :)

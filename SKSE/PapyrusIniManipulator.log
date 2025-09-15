@@ -1,0 +1,8 @@
+14.09.2025 21:42:59 [main.cpp:16] PapyrusIniManipulator version 1.9.2.0 is loading into 1.5.97.0
+14.09.2025 21:42:59 [launchers.hpp:29] Papyrus functions registered
+14.09.2025 21:42:59 [launchers.hpp:39] Trying to register console commands
+14.09.2025 21:42:59 [main.cpp:38] Pretty-print mode value is true
+14.09.2025 21:42:59 [main.cpp:40] Translation mode value is true
+14.09.2025 21:43:55 [console.hpp:76] PullValueFromIni and PVFI console commands registered
+14.09.2025 21:43:55 [console.hpp:103] PushValueToIni and PVTI console commands registered
+14.09.2025 21:43:55 [console.hpp:114] Console commands registered

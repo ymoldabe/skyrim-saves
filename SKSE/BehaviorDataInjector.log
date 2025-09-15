@@ -1,0 +1,20 @@
+[09/14/25 21:42:54][info](Logger.hpp:148) Logger init - Skyrim Special Edition 1-5-97-0
+[09/14/25 21:42:54][info](main.cpp:36) BehaviorDataInjector v0.1.3.0 loaded
+[09/14/25 21:43:02][info](DataHandler.cpp:14) Parsing BDI Data In "Data\SKSE\Plugins\BehaviorDataInjector\PayloadFramework_BDI.json"
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "PIE", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:14) Parsing BDI Data In "Data\SKSE\Plugins\BehaviorDataInjector\RD_BDI.json"
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "Collision_AttackStart", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "Collision_Start", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "Collision_Add", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "Collision_Remove", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "PhResistEnd", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "Collision_AttackEnd", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "Collision_Cancel", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:14) Parsing BDI Data In "Data\SKSE\Plugins\BehaviorDataInjector\Test_BDI.json"
+[09/14/25 21:43:02][info](DataHandler.cpp:35) Stored a BDI variable: name: "MaxsuTestInt", type: "kInt", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](DataHandler.cpp:35) Stored a BDI variable: name: "MaxsuTestBool", type: "kBool", projectPath: "ACTORS\CHARACTER".
+[09/14/25 21:43:02][info](DataHandler.cpp:35) Stored a BDI variable: name: "MaxsuTestFloat", type: "kFloat", projectPath: "ACTORS\HORSE".
+[09/14/25 21:43:02][info](DataHandler.cpp:41) Stored a BDI event: name: "MaxsuTestEvent", type: "kEvent", projectPath: "ACTORS".
+[09/14/25 21:43:02][info](Hook.h:19) BDI::CreateSymbolIdMapHook::InstallHook Done!
+[09/14/25 21:43:54][warning](DataHandler.cpp:91) Fail to Inject a event "Collision_Cancel" to graph "1HM_Behavior.hkb"
+[09/14/25 21:43:54][warning](DataHandler.cpp:91) Fail to Inject a event "Collision_Cancel" to graph "MagicBehavior.hkb"

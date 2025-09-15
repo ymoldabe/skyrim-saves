@@ -1,0 +1,136 @@
+[21:42:59:870] PapyrusTweaks v4.1.0
+[21:42:59:870] loaded plugin
+[21:42:59:883] PapyrusOpsPerFrameHook hooked at address 7ff6630685a8
+[21:42:59:883] PapyrusOpsPerFrameHook hooked at offset 12785a8
+[21:42:59:883] FixToggleScriptsSaveHook for saves hooked at address 7ff66271b706
+[21:42:59:883] FixToggleScriptsSaveHook hooked at offset 92b706
+[21:42:59:883] FixToggleScriptsDumpHook for stack dumps hooked at address 7ff66271b9ac
+[21:42:59:883] FixToggleScriptsDumpHook hooked at offset 92b9ac
+[21:42:59:883] FixScriptPageAllocation set!
+[21:42:59:883] FixIsHostileToActorCrash hooked at address 7ff662740bd6
+[21:42:59:883] FixIsHostileToActorCrash hooked at offset 950bd6
+[21:42:59:883] StackDumpTimeoutModifier hooked at address 7ff66271aa2e
+[21:42:59:883] StackDumpTimeoutModifier hooked at offset 92aa2e
+[21:42:59:883] FixDelayedTypeCast hooked at address 7ff663078b58
+[21:42:59:883] FixDelayedTypeCast hooked at offset 1288b58
+[21:42:59:883] FixDelayedTypeCast hooked at address 7ff663079840
+[21:42:59:883] FixDelayedTypeCast hooked at offset 1289840
+[21:42:59:883] FixDelayedTypeCastVFunc hook set!
+[21:42:59:883] EnableLoadDocStrings hooked at address 7ff662710aa4
+[21:42:59:883] EnableLoadDocStrings hooked at offset 920aa4
+[21:42:59:883] EnableLoadDebugInformation hooked at address 7ff662710aa4
+[21:42:59:883] EnableLoadDebugInformation hooked at offset 920aa4
+[21:42:59:883] ValidationSignaturesHook hooked at address 7ff6630522ed
+[21:42:59:883] ValidationSignaturesHook at offset 12622ed
+[21:42:59:883] BaseTypeMismatch hooked at address 7ff6626f7392
+[21:42:59:883] BaseTypeMismatch at offset 907392
+[21:42:59:884] SummarizeStackDumpHook placed!
+[21:42:59:884] CallableFromTaskletInterceptHook hooked at address 7ff6630522ba
+[21:42:59:884] CallableFromTaskletInterceptHook hooked at offset 12622ba
+[21:42:59:884] Excluding class: UI
+[21:42:59:884] Excluding class: ConsoleUtil
+[21:42:59:884] Excluding class: PO3_SKSEFunctions
+[21:42:59:884] Excluding class: MfgConsole
+[21:42:59:884] Excluding class: MFGConsoleFunc
+[21:42:59:884] Excluding class: Input
+[21:42:59:884] Excluding class: Debug
+[21:42:59:884] Excluding class: Utility
+[21:42:59:884] Excluding class: PapyrusTweaks
+[21:42:59:884] Excluding class: Quest
+[21:42:59:884] Excluding method prefix: Activate
+[21:42:59:884] Excluding method prefix: Add
+[21:42:59:884] Excluding method prefix: Advance
+[21:42:59:884] Excluding method prefix: Allow
+[21:42:59:884] Excluding method prefix: Attach
+[21:42:59:884] Excluding method prefix: Apply
+[21:42:59:884] Excluding method prefix: Block
+[21:42:59:884] Excluding method prefix: Cast
+[21:42:59:884] Excluding method prefix: Change
+[21:42:59:884] Excluding method prefix: Clear
+[21:42:59:884] Excluding method prefix: Close
+[21:42:59:884] Excluding method prefix: Complete
+[21:42:59:884] Excluding method prefix: Create
+[21:42:59:884] Excluding method prefix: Damage
+[21:42:59:884] Excluding method prefix: Delete
+[21:42:59:884] Excluding method prefix: Disable
+[21:42:59:884] Excluding method prefix: Disallow
+[21:42:59:884] Excluding method prefix: Dismount
+[21:42:59:884] Excluding method prefix: Dispel
+[21:42:59:884] Excluding method prefix: DoCombatSpellApply
+[21:42:59:884] Excluding method prefix: Draw
+[21:42:59:884] Excluding method prefix: Drop
+[21:42:59:884] Excluding method prefix: Enable
+[21:42:59:884] Excluding method prefix: End
+[21:42:59:884] Excluding method prefix: Equip
+[21:42:59:884] Excluding method prefix: Evaluate
+[21:42:59:884] Excluding method prefix: Fade
+[21:42:59:884] Excluding method prefix: Fail
+[21:42:59:884] Excluding method prefix: Fire
+[21:42:59:884] Excluding method prefix: Force
+[21:42:59:884] Excluding method prefix: GetAnimation
+[21:42:59:884] Excluding method prefix: GetQuest
+[21:42:59:884] Excluding method prefix: Hide
+[21:42:59:884] Excluding method prefix: Hold
+[21:42:59:884] Excluding method prefix: Ignore
+[21:42:59:884] Excluding method prefix: Increment
+[21:42:59:884] Excluding method prefix: Keep
+[21:42:59:884] Excluding method prefix: Kill
+[21:42:59:884] Excluding method prefix: Knock
+[21:42:59:884] Excluding method prefix: Learn
+[21:42:59:884] Excluding method prefix: Load
+[21:42:59:884] Excluding method prefix: Lock
+[21:42:59:884] Excluding method prefix: Mod
+[21:42:59:884] Excluding method prefix: Move
+[21:42:59:884] Excluding method prefix: Mute
+[21:42:59:884] Excluding method prefix: Open
+[21:42:59:884] Excluding method prefix: Place
+[21:42:59:884] Excluding method prefix: Play
+[21:42:59:884] Excluding method prefix: Pop
+[21:42:59:884] Excluding method prefix: Precache
+[21:42:59:884] Excluding method prefix: Process
+[21:42:59:884] Excluding method prefix: Push
+[21:42:59:884] Excluding method prefix: Queue
+[21:42:59:884] Excluding method prefix: Quit
+[21:42:59:884] Excluding method prefix: Regenerate
+[21:42:59:884] Excluding method prefix: Register
+[21:42:59:884] Excluding method prefix: Release
+[21:42:59:884] Excluding method prefix: RemoteCast
+[21:42:59:884] Excluding method prefix: Remove
+[21:42:59:884] Excluding method prefix: Request
+[21:42:59:884] Excluding method prefix: Reset
+[21:42:59:884] Excluding method prefix: Restore
+[21:42:59:884] Excluding method prefix: Resurrect
+[21:42:59:884] Excluding method prefix: Revert
+[21:42:59:884] Excluding method prefix: Save
+[21:42:59:884] Excluding method prefix: Say
+[21:42:59:884] Excluding method prefix: Send
+[21:42:59:884] Excluding method prefix: Serve
+[21:42:59:884] Excluding method prefix: Set
+[21:42:59:884] Excluding method prefix: Shake
+[21:42:59:884] Excluding method prefix: Sheath
+[21:42:59:884] Excluding method prefix: Show
+[21:42:59:884] Excluding method prefix: Start
+[21:42:59:884] Excluding method prefix: Stop
+[21:42:59:884] Excluding method prefix: Teach
+[21:42:59:884] Excluding method prefix: TempClone
+[21:42:59:884] Excluding method prefix: Tether
+[21:42:59:884] Excluding method prefix: Toggle
+[21:42:59:884] Excluding method prefix: Translate
+[21:42:59:884] Excluding method prefix: Trap
+[21:42:59:884] Excluding method prefix: Trigger
+[21:42:59:884] Excluding method prefix: Try
+[21:42:59:884] Excluding method prefix: Unequip
+[21:42:59:884] Excluding method prefix: Unlock
+[21:42:59:884] Excluding method prefix: UnMute
+[21:42:59:884] Excluding method prefix: UnPause
+[21:42:59:884] Excluding method prefix: Update
+[21:42:59:884] Excluding method prefix: Unregister
+[21:42:59:884] AttemptFunctionCallHook hooked at address 7ff66306c206
+[21:42:59:884] AttemptFunctionCallHook hooked at offset 127c206
+[21:42:59:884] Hooked KeepIgnoreMemoryLimitFlag at address 7ff66271aac1
+[21:42:59:884] Hooked KeepIgnoreMemoryLimitFlag at offset 92aac1
+[21:43:26:544] Binding functions...
+[21:43:26:544] Registered GetPapyrusTweaksVersion
+[21:43:26:544] Registed IsMainThreadTweakActive
+[21:43:26:544] Registed DisableFastMode
+[21:43:26:544] Registed EnableFastMode

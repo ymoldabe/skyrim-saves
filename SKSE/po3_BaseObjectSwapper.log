@@ -1,0 +1,69 @@
+[21:43:00:102] po3_BaseObjectSwapper v3.3.1
+[21:43:00:102] Game version : 1-5-97-0
+[21:43:02:761] ************HOOKS*************
+[21:43:02:761] Installed class RE::TESObjectREFR form swap
+[21:43:02:761] Installed class RE::Hazard form swap
+[21:43:02:761] Installed class RE::ArrowProjectile form swap
+[21:43:02:813] ************MERGES************
+[21:43:02:813] Failed to dispatch message to MergeMapper
+[21:43:02:813] MergeMapper not detected
+[21:43:43:253] *************INI**************
+[21:43:43:268] 9 matching inis found...
+[21:43:43:268] INI : Data\DynDOLOD_SWAP.ini
+[21:43:43:276] 	reading [References]
+[21:43:43:276] 			413 swaps found
+[21:43:43:277] INI : Data\Embers XD - Solitude Braziers_SWAP.ini
+[21:43:43:287] 	reading [References]
+[21:43:43:287] 			13 swaps found
+[21:43:43:287] INI : Data\FX Glow Remover_SWAP.ini
+[21:43:43:295] 	reading [Forms]
+[21:43:43:295] 			10 swaps found
+[21:43:43:295] INI : Data\Ivy Replacer BOS_SWAP.ini
+[21:43:43:303] 	reading [Forms]
+[21:43:43:303] 			26 swaps found
+[21:43:43:303] 				fail : [XJKFDIvy01|XJKFDstonewallivyMerge01|NONE|chanceR(100)] (BASE formID not found)
+[21:43:43:303] 				fail : [XJKFDIvy02|XJKFDstonewallivyMerge02|NONE|chanceR(100)] (BASE formID not found)
+[21:43:43:303] 				fail : [XJKFDIvy03|XJKFDstonewallivyMerge03|NONE|chanceR(100)] (BASE formID not found)
+[21:43:43:303] 				fail : [XJKFDIvy04|XJKFDstonewallivyMerge04|NONE|chanceR(100)] (BASE formID not found)
+[21:43:43:303] INI : Data\Roadchunk_SWAP.ini
+[21:43:43:313] 	reading [Forms]
+[21:43:43:313] 			36 swaps found
+[21:43:43:313] INI : Data\ThronesExpanded_SWAP.ini
+[21:43:43:319] 	reading [Forms] : 1 conditions
+[21:43:43:319] 			1 form swaps found
+[21:43:43:319] 	reading [Transforms] : 1 conditions
+[21:43:43:319] 			1 ref property overrides found
+[21:43:43:319] 	reading [Forms]
+[21:43:43:319] 			6 swaps found
+[21:43:43:319] INI : Data\WSU_SWAP.ini
+[21:43:43:331] 	reading [Forms]
+[21:43:43:331] 			183 swaps found
+[21:43:43:331] INI : Data\Whiterun Has Walls_SWAP.ini
+[21:43:43:339] 	reading [References]
+[21:43:43:339] 			293 swaps found
+[21:43:43:341] INI : Data\zWhiterun Has Walls - Lux Orbis Patch_SWAP.ini
+[21:43:43:348] 	reading [References]
+[21:43:43:348] 			52 swaps found
+[21:43:43:348] ************RESULT************
+[21:43:43:348] 251 form-form swaps
+[21:43:43:348] 1 conditional form swaps
+[21:43:43:348] 768 ref-form swaps
+[21:43:43:348] 0 ref property overrides
+[21:43:43:348] 1 conditional ref property overrides
+[21:43:43:348] **********CONFLICTS***********
+[21:43:43:348] [Forms]
+[21:43:43:348] 	No conflicts found
+[21:43:43:348] [References]
+[21:43:43:348] 	0x08282F~Skyrim.esm
+[21:43:43:348] 		winning swap : FXfireWithEmbers01_Cheap (Data\zWhiterun Has Walls - Lux Orbis Patch_SWAP.ini)
+[21:43:43:348] 		1 conflicts
+[21:43:43:348] 			FXfireWithEmbers01_Cheap|posA(29919.755859,-4332.945312,-2633.287597) (Data\Whiterun Has Walls_SWAP.ini)
+[21:43:43:348] 	0x08282E~Skyrim.esm
+[21:43:43:348] 		winning swap : FXSmokeChimney02 (Data\zWhiterun Has Walls - Lux Orbis Patch_SWAP.ini)
+[21:43:43:348] 		1 conflicts
+[21:43:43:348] 			FXSmokeChimney02|posA(29920.271484,-4336.416992,-2604.891845) (Data\Whiterun Has Walls_SWAP.ini)
+[21:43:43:348] 	0x082830~Skyrim.esm
+[21:43:43:348] 		winning swap : LuxOrbisQwafeeWRBrazier01 (Data\zWhiterun Has Walls - Lux Orbis Patch_SWAP.ini)
+[21:43:43:348] 		1 conflicts
+[21:43:43:348] 			WRBrazier01|posA(29918.816406,-4333.690918,-2653.177002) (Data\Whiterun Has Walls_SWAP.ini)
+[21:43:43:348] *************END**************

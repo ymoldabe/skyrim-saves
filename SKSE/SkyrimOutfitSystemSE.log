@@ -1,0 +1,34 @@
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\Utility.cpp(60): [info] INI file was successfully loaded.
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(45): [info] Extra logging disabled.
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(93): [info] Load: SkyrimOutfitSystemSE v0-5-0-0
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(96): [info] Game type: SE
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(99): [info] Game version: 1-5-97-0
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(127): [info] Patching player skinning
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(23): [info] Patching vanilla player skinning
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(24): [info] TESObjectARMO_ApplyArmorAddon = 228ad0
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(25): [info] DontVanillaSkinPlayer_Hook = 364652
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(63): [info] Patching vanilla player skinning at addr = 7ff662154652. base = 7ff661df0000
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(66): [info] Done
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(79): [info] Patching shim worn flags
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(80): [info] ShimWornFlags_Hook = 362f0c
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(81): [info] InventoryChanges_GetWornMask = 1d9040
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(132): [info] Patching shim worn flags at addr = 7ff662152f0c. base = 7ff661df0000
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(135): [info] Done
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(148): [info] Patching custom skin player
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(149): [info] CustomSkinPlayer_Hook = 364301
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(150): [info] InventoryChanges_ExecuteVisitorOnWorn = 1e51d0
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(201): [info] Patching custom skin player at addr = 140696184242945. base = 140696180686848
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(204): [info] Done
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(217): [info] Patching fix for equip conflict check
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(218): [info] FixEquipConflictCheck_Hook = 60cac7
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(219): [info] BGSBipedObjectForm_TestBodyPartByIndex = 1820a0
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(280): [info] Patching fix equip conflict check at addr = 7ff6623fcac7. base = 7ff661df0000
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(283): [info] Done
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(296): [info] Patching fix for skill level
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(297): [info] GetSkillToLevel_Hook = 624012
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(298): [info] BipedAnim__GetActorRaceBodyArmorPtrPtr = 62b7b0
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(331): [info] Patching skill level logic at addr = 7ff662414012. base = 7ff661df0000
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\hooking\Hooks_PRE_AE.cpp(334): [info] Done
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(131): [info] Registering messaging callback
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(135): [info] Registering serialization callback
+C:\Users\m\source\repos\SkyrimOutfitSystemSE\src\main.cpp(141): [info] Registering papyrus

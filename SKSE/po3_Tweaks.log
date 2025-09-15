@@ -1,0 +1,37 @@
+[21:43:00:874] po3_Tweaks v1.14.1
+[21:43:00:874] Game version : 1-5-97-0
+[21:43:02:772] *****************POST LOAD PATCH******************
+[21:43:02:783] Settings - Loading [Fixes]
+[21:43:02:783] Settings - Loading [Tweaks]
+[21:43:02:784] Settings - Loading [Experimental]
+[21:43:02:784] 	[FIXES]
+[21:43:02:784] 		Installed distant ref load crash fix
+[21:43:02:784] 		Installed map marker placement fix
+[21:43:02:784] 		Installed 'Can't Be Taken' book flag fix
+[21:43:02:784] 		Installed projectile range fix
+[21:43:02:784] 		Installed combat dialogue fix
+[21:43:02:784] 		Installed IsFurnitureAnimType fix
+[21:43:02:784] 		Installed light attach crash fix
+[21:43:02:784] 		Installed effect shader z buffer fix
+[21:43:02:784] 		Installed toggle collision fix
+[21:43:02:784] 		Installed skinned decal delete fix
+[21:43:02:784] 		Installed jumping bonus fix
+[21:43:02:784] 		Installed toggle global AI fix
+[21:43:02:785] 		Installed use furniture in combat fix
+[21:43:02:785] 		Installed editorID cache
+[21:43:02:786] 		Installed worn restrictions for weapons patch
+[21:43:02:786] 		Installed MagicItemFindKeywordFunctor crash fix
+[21:43:02:786] 	[TWEAKS]
+[21:43:02:786] 		Installed faction stealing tweak
+[21:43:02:786] 	[EXPERIMENTAL]
+[21:43:02:813] ************PLUGIN COMPATIBILITY CHECK************
+[21:43:02:813] Scrambled Bugs : AttachHitEffect patch is enabled
+[21:43:02:813] ***************POST POST LOAD PATCH***************
+[21:43:02:813] 	[FIXES]
+[21:43:26:619] ********************FUNCTIONS*********************
+[21:43:26:619] Registered IsTweakInstalled
+[21:43:55:472] ****************DATA LOADED PATCH*****************
+[21:43:55:472] 	[FIXES]
+[21:43:55:472] 		Installed breathing sound fix
+[21:43:55:472] 		[Screenshot Location Fix] C:\Games\The Elder Scrolls V Skyrim - Special Edition\ -> G:\Games\The Elder Scrolls V Skyrim - Special Edition
+[21:43:55:472] 	[TWEAKS]

@@ -1,0 +1,632 @@
+SKSE64 runtime: initialize (version = 2.0.20 01050610 01DC25A7615222D0, os = 6.2 (9200))
+imagebase = 00007FF661DF0000
+reloc mgr imagebase = 00007FF661DF0000
+config path = G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\skse.ini
+plugin directory = G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ActorBasePerkFix.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ActorBasePerkFix.dll (00000001 Actor Base Perk Fix 00000001) loaded correctly (handle 1)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AHZmoreHUDInventory.dll
+registering plugin listener for SKSE at 2 of 3
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AHZmoreHUDInventory.dll (00000001 Ahzaab's moreHUD Inventory Plugin 00002721) loaded correctly (handle 2)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AlternateConversationCamera.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AlternateConversationCamera.dll (00000001 Alternate Conversation Camera 00000001) loaded correctly (handle 3)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AnimationMotionRevolution.dll
+plugin 4 allocated 45 bytes from branch pool
+plugin 4 allocated 45 bytes from branch pool
+plugin 4 allocated 45 bytes from branch pool
+plugin 4 allocated 45 bytes from branch pool
+plugin 4 allocated 45 bytes from branch pool
+plugin 4 allocated 45 bytes from branch pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AnimationMotionRevolution.dll (00000001 AnimationMotionRevolution 01050030) loaded correctly (handle 4)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AnimationQueueFix.dll
+plugin 5 allocated 14 bytes from branch pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\AnimationQueueFix.dll (00000001 AnimationQueueFix 01000010) loaded correctly (handle 5)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BackportedESLSupport.dll
+plugin 6 allocated 128 bytes from branch pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BackportedESLSupport.dll (00000001 BackportedESLSupport 01020000) loaded correctly (handle 6)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BashBugFix.dll
+registering plugin listener for SKSE at 7 of 8
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BashBugFix.dll (00000001 Bash Bug Fix 00000003) loaded correctly (handle 7)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BehaviorDataInjector.dll
+registering plugin listener for SKSE at 8 of 9
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BehaviorDataInjector.dll (00000001 BehaviorDataInjector 00010030) loaded correctly (handle 8)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BetterJumpingSE.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\BetterJumpingSE.dll (00000001 BetterJumpingSE 00000001) loaded correctly (handle 9)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CastingBar.dll
+registering plugin listener for SKSE at 10 of 11
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CastingBar.dll (00000001 CastingBar 02010040) loaded correctly (handle 10)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\cbp.dll
+registering plugin listener for SKSE at 11 of 12
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\cbp.dll (00000001 CBPC plugin 00010602) loaded correctly (handle 11)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ClassicSprinting.dll
+registering plugin listener for SKSE at 12 of 13
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ClassicSprinting.dll (00000001 Classic Sprinting Redone 00000002) loaded correctly (handle 12)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CombatMusicFix.dll
+registering plugin listener for SKSE at 13 of 14
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CombatMusicFix.dll (00000001 CombatMusicFix 00000001) loaded correctly (handle 13)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CommunityShaders.dll
+registering plugin listener for SKSE at 14 of 15
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CommunityShaders.dll (00000001 CommunityShaders 01030040) loaded correctly (handle 14)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ConsoleUtilSSE.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ConsoleUtilSSE.dll does not appear to be an SKSE plugin
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CraftingCategories.dll
+plugin 15 allocated 42 bytes from branch pool
+registering plugin listener for SKSE at 15 of 16
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CraftingCategories.dll (00000001 CraftingCategories 00000001) loaded correctly (handle 15)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CustomSkills.dll
+plugin 16 allocated 237 bytes from branch pool
+registering plugin listener for SKSE at 16 of 17
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\CustomSkills.dll (00000001 CustomSkills 00000002) loaded correctly (handle 16)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DbSkseFunctions.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DbSkseFunctions.dll (00000001 DbSkseFunctions 00000010) loaded correctly (handle 17)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DifficultyBalance.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DifficultyBalance.dll (00000001 DifficultyBalance 00000001) loaded correctly (handle 18)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DisableFollowerCollision.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DisableFollowerCollision.dll (00000001 DisableFollowerCollision 00000001) loaded correctly (handle 19)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DismemberingFramework.dll
+registering plugin listener for SKSE at 20 of 21
+registering plugin listener for (null) at 20 of 21
+plugin 20 allocated 16 bytes from branch pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DismemberingFramework.dll (00000001 DismemberingFramework 01000060) loaded correctly (handle 20)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\doticu_skypal.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\doticu_skypal.dll (00000001 doticu_skypal 00000001) loaded correctly (handle 21)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DtryKeyUtil.dll
+registering plugin listener for SKSE at 22 of 23
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\DtryKeyUtil.dll (00000001 DtryKeyUtil 00000001) loaded correctly (handle 22)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\EnchantmentReloadFixSE.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\EnchantmentReloadFixSE.dll (00000001 EnchantReloadFix Plugin 00000001) loaded correctly (handle 23)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\EngineFixes.dll
+registering plugin listener for SKSE at 24 of 25
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\EngineFixes.dll (00000001 EngineFixes plugin 00000005) loaded correctly (handle 24)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\FaceGenFixes.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\FaceGenFixes.dll (00000001 FaceGenFixes 00000001) loaded correctly (handle 25)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\FloatingDamage.dll
+registering plugin listener for SKSE at 26 of 27
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\FloatingDamage.dll (00000001 FloatingDamage 00000001) loaded correctly (handle 26)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\FloatingDamageV2.dll
+registering plugin listener for SKSE at 27 of 28
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\FloatingDamageV2.dll (00000001 FloatingDamageV2 00000001) loaded correctly (handle 27)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\GrassCacheHelperNG.dll
+plugin 28 allocated 15 bytes from branch pool
+registering plugin listener for SKSE at 28 of 29
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\GrassCacheHelperNG.dll (00000001 GrassCacheHelperNG 01000010) loaded correctly (handle 28)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\hdtSMP64.dll
+registering plugin listener for SKSE at 29 of 30
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\hdtSMP64.dll (00000001 hdtSMP64 00030F34) loaded correctly (handle 29)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\HookDamage.dll
+registering plugin listener for SKSE at 30 of 31
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\HookDamage.dll (00000001 HookDamage 00000001) loaded correctly (handle 30)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ImmersiveEquipmentDisplays.dll
+plugin 31 allocated 336 bytes from branch pool
+plugin 31 allocated 384 bytes from local pool
+registering plugin listener for SKSE at 31 of 32
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ImmersiveEquipmentDisplays.dll (00000001 ImmersiveEquipmentDisplays 00010704) loaded correctly (handle 31)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ImprovementNamesCustomizedSSE.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ImprovementNamesCustomizedSSE.dll (00000001 ImprovementNamesCustomizedSSE 00000001) loaded correctly (handle 32)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\InstantlySkipDialogueNG.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\InstantlySkipDialogueNG.dll (00000001 InstantlySkipDialogueNG 01000000) loaded correctly (handle 33)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\InventoryFunctions64.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\InventoryFunctions64.dll (00000001 Inventory Functions plugin 00000001) loaded correctly (handle 34)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\InventoryInjector.dll
+plugin 35 allocated 8 bytes from branch pool
+registering plugin listener for SKSE at 35 of 36
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\InventoryInjector.dll (00000001 InventoryInjector 00000001) loaded correctly (handle 35)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\KeyboardShortcutsFix.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\KeyboardShortcutsFix.dll (00000001 KeyboardShortcutsFix 00000001) loaded correctly (handle 36)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\LightingUtil.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\LightingUtil.dll does not appear to be an SKSE plugin
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\MCMHelper.dll
+registering plugin listener for SKSE at 37 of 38
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\MCMHelper.dll (00000001 MCMHelper 00000001) loaded correctly (handle 37)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\MoreInformativeConsole.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\MoreInformativeConsole.dll (00000001 More Informative Console 01020020) loaded correctly (handle 38)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\NGIO-NG.dll
+registering plugin listener for SKSE at 39 of 40
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\NGIO-NG.dll (00000001 NGIO-NG 01050050) loaded correctly (handle 39)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\NotificationFilter.dll
+plugin 40 allocated 20 bytes from branch pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\NotificationFilter.dll (00000001 NotificationFilter 01020010) loaded correctly (handle 40)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\OpenAnimationReplacer-IEDConditionExtensions.dll
+registering plugin listener for SKSE at 41 of 42
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\OpenAnimationReplacer-IEDConditionExtensions.dll (00000001 OpenAnimationReplacer-IEDConditionExtensions 01000020) loaded correctly (handle 41)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\OpenAnimationReplacer.dll
+registering plugin listener for SKSE at 42 of 43
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 61 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin 42 allocated 14 bytes from branch pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\OpenAnimationReplacer.dll (00000001 OpenAnimationReplacer 02030060) loaded correctly (handle 42)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PAPER.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PAPER.dll (00000001 PAPER 02020040) loaded correctly (handle 43)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PapyrusIniManipulator.dll
+registering plugin listener for SKSE at 44 of 45
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PapyrusIniManipulator.dll (00000001 PapyrusIniManipulator 01090020) loaded correctly (handle 44)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PapyrusTweaks.dll
+registering plugin listener for SKSE at 45 of 46
+plugin 45 allocated 42 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 48 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin 45 allocated 14 bytes from branch pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PapyrusTweaks.dll (00000001 PapyrusTweaks 00000004) loaded correctly (handle 45)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PapyrusUtil.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PapyrusUtil.dll (00000001 papyrusutil plugin 00000002) loaded correctly (handle 46)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PayloadInterpreter.dll
+registering plugin listener for SKSE at 47 of 48
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\PayloadInterpreter.dll (00000001 PayloadInterpreter 00000001) loaded correctly (handle 47)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_BaseObjectSwapper.dll
+registering plugin listener for SKSE at 48 of 49
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_BaseObjectSwapper.dll (00000001 Base Object Swapper 00000003) loaded correctly (handle 48)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_DualCastingFix.dll
+registering plugin listener for SKSE at 49 of 50
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_DualCastingFix.dll (00000001 DualCastingFix 00000001) loaded correctly (handle 49)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_LightPlacer.dll
+plugin 50 allocated 512 bytes from branch pool
+registering plugin listener for SKSE at 50 of 51
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_LightPlacer.dll (00000001 LightPlacer 00000003) loaded correctly (handle 50)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_PapyrusExtender.dll
+registering plugin listener for SKSE at 51 of 52
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_PapyrusExtender.dll (00000001 powerofthree's Papyrus Extender 00000005) loaded correctly (handle 51)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_ReadOrTakeBooks.dll
+registering plugin listener for SKSE at 52 of 53
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_ReadOrTakeBooks.dll (00000001 Read Or Take Books 00000001) loaded correctly (handle 52)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_SalesOverflowSolved.dll
+plugin 53 allocated 16 bytes from branch pool
+registering plugin listener for SKSE at 53 of 54
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_SalesOverflowSolved.dll (00000001 Sales Overflow Solved 00000001) loaded correctly (handle 53)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_Tweaks.dll
+plugin 54 allocated 450 bytes from branch pool
+registering plugin listener for SKSE at 54 of 55
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\po3_Tweaks.dll (00000001 po3_Tweaks 00000001) loaded correctly (handle 54)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\QuickLootEE.dll
+plugin 55 allocated 64 bytes from branch pool
+registering plugin listener for SKSE at 55 of 56
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\QuickLootEE.dll (00000001 QuickLootEE 01010000) loaded correctly (handle 55)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\RFAB.dll
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 1024 bytes from branch pool
+registering plugin listener for SKSE at 56 of 57
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\RFAB.dll (00000001 RFAB 00000010) loaded correctly (handle 56)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\scattered-object-solution.dll
+registering plugin listener for SKSE at 57 of 58
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\scattered-object-solution.dll (00000001 scattered-object-solution 01010010) loaded correctly (handle 57)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ScrambledBugs.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\ScrambledBugs.dll (00000001 ScrambledBugs 00000011) loaded correctly (handle 58)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SimpleDualSheath.dll
+plugin 59 allocated 160 bytes from branch pool
+plugin 59 allocated 720 bytes from local pool
+registering plugin listener for SKSE at 59 of 60
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SimpleDualSheath.dll (00000001 SimpleDualSheath 00010506) loaded correctly (handle 59)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\skee64-memleak-patch.dll
+registering plugin listener for SKSE at 60 of 61
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\skee64-memleak-patch.dll (00000001 skee64-memleak-patch 00010000) loaded correctly (handle 60)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\skee64.dll
+registering plugin listener for SKSE at 61 of 62
+registering plugin listener for (null) at 61 of 62
+plugin 61 allocated 512 bytes from branch pool
+plugin 61 allocated 512 bytes from local pool
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\skee64.dll (00000001 skee 00000001) loaded correctly (handle 61)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyPatcher.dll
+registering plugin listener for SKSE at 62 of 63
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyPatcher.dll (00000001 SkyPatcher 00000005) loaded correctly (handle 62)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyrimOutfitSystemSE.dll
+plugin 63 allocated 128 bytes from branch pool
+registering plugin listener for SKSE at 63 of 64
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyrimOutfitSystemSE.dll (00000001 SkyrimOutfitSystemSE 00000001) loaded correctly (handle 63)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyrimScripting.MessageBox.dll
+registering plugin listener for SKSE at 64 of 65
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyrimScripting.MessageBox.dll (00000001 SkyrimScripting.MessageBox 00000010) loaded correctly (handle 64)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyrimSoulsRE.dll
+registering plugin listener for SKSE at 65 of 66
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SkyrimSoulsRE.dll (00000001 SkyrimSoulsRE 00000002) loaded correctly (handle 65)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SSEDisplayTweaks.dll
+plugin 66 allocated 360 bytes from branch pool
+plugin 66 allocated 1024 bytes from local pool
+registering plugin listener for SKSE at 66 of 67
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\SSEDisplayTweaks.dll (00000001 SSEDisplayTweaks 00000507) loaded correctly (handle 66)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\StayAtSystemPageSE.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\StayAtSystemPageSE.dll (00000001 StayAtSystemPage 00000001) loaded correctly (handle 67)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\TerrainHelper.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\TerrainHelper.dll (00000001 TerrainHelper 01000000) loaded correctly (handle 68)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\TrueHUD.dll
+plugin 69 allocated 256 bytes from branch pool
+registering plugin listener for SKSE at 69 of 70
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\TrueHUD.dll (00000001 TrueHUD 00000001) loaded correctly (handle 69)
+checking plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\YesImSure.dll
+plugin G:\Games\The Elder Scrolls V Skyrim - Special Edition\Data\SKSE\Plugins\\YesImSure.dll (00000001 YesImSure 00000001) loaded correctly (handle 70)
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 2
+sending message type 0 to plugin 7
+sending message type 0 to plugin 8
+plugin 8 allocated 16 bytes from branch pool
+sending message type 0 to plugin 10
+sending message type 0 to plugin 11
+sending message type 0 to plugin 12
+sending message type 0 to plugin 13
+sending message type 0 to plugin 14
+sending message type 0 to plugin 15
+sending message type 0 to plugin 16
+sending message type 0 to plugin 20
+sending message type 0 to plugin 22
+sending message type 0 to plugin 24
+sending message type 0 to plugin 26
+sending message type 0 to plugin 27
+sending message type 0 to plugin 28
+sending message type 0 to plugin 29
+sending message type 0 to plugin 30
+sending message type 0 to plugin 31
+sending message type 0 to plugin 35
+sending message type 0 to plugin 37
+sending message type 0 to plugin 39
+sending message type 0 to plugin 41
+sending message type 0 to plugin 42
+sending message type 0 to plugin 44
+sending message type 0 to plugin 45
+sending message type 0 to plugin 47
+sending message type 0 to plugin 48
+sending message type 0 to plugin 49
+sending message type 0 to plugin 50
+sending message type 0 to plugin 51
+sending message type 0 to plugin 52
+sending message type 0 to plugin 53
+sending message type 0 to plugin 54
+sending message type 0 to plugin 55
+sending message type 0 to plugin 56
+sending message type 0 to plugin 57
+sending message type 0 to plugin 59
+sending message type 0 to plugin 60
+sending message type 0 to plugin 61
+sending message type 0 to plugin 62
+sending message type 0 to plugin 63
+sending message type 0 to plugin 64
+sending message type 0 to plugin 65
+sending message type 0 to plugin 66
+sending message type 0 to plugin 69
+dispatched message.
+dispatch message (1) to plugin listeners
+sending message type 1 to plugin 2
+sending message type 1 to plugin 7
+sending message type 1 to plugin 8
+sending message type 1 to plugin 10
+sending message type 1 to plugin 11
+sending message type 1 to plugin 12
+sending message type 1 to plugin 13
+sending message type 1 to plugin 14
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+plugin 14 allocated 14 bytes from branch pool
+sending message type 1 to plugin 15
+sending message type 1 to plugin 16
+sending message type 1 to plugin 20
+sending message type 1 to plugin 22
+sending message type 1 to plugin 24
+sending message type 1 to plugin 26
+sending message type 1 to plugin 27
+registering plugin listener for HookDamage at 27 of 71
+sending message type 1 to plugin 28
+sending message type 1 to plugin 29
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 61
+dispatched message.
+sending message type 1 to plugin 30
+sending message type 1 to plugin 31
+sending message type 1 to plugin 35
+sending message type 1 to plugin 37
+sending message type 1 to plugin 39
+sending message type 1 to plugin 41
+sending message type 1 to plugin 42
+dispatch message (-422868135) to plugin listeners
+sending message type 1 to plugin 44
+sending message type 1 to plugin 45
+sending message type 1 to plugin 47
+sending message type 1 to plugin 48
+dispatch message (-422868135) to plugin listeners
+sending message type 1 to plugin 49
+sending message type 1 to plugin 50
+dispatch message (-422868135) to plugin listeners
+sending message type 1 to plugin 51
+sending message type 1 to plugin 52
+sending message type 1 to plugin 53
+sending message type 1 to plugin 54
+sending message type 1 to plugin 55
+sending message type 1 to plugin 56
+sending message type 1 to plugin 57
+sending message type 1 to plugin 59
+sending message type 1 to plugin 60
+sending message type 1 to plugin 61
+sending message type 1 to plugin 62
+sending message type 1 to plugin 63
+sending message type 1 to plugin 64
+sending message type 1 to plugin 65
+sending message type 1 to plugin 66
+sending message type 1 to plugin 69
+dispatched message.
+init complete
+hooked dinput
+dispatch message (6) to plugin listeners
+sending message type 6 to plugin 2
+sending message type 6 to plugin 7
+sending message type 6 to plugin 8
+sending message type 6 to plugin 10
+sending message type 6 to plugin 11
+sending message type 6 to plugin 12
+sending message type 6 to plugin 13
+sending message type 6 to plugin 14
+sending message type 6 to plugin 15
+sending message type 6 to plugin 16
+sending message type 6 to plugin 20
+sending message type 6 to plugin 22
+sending message type 6 to plugin 24
+sending message type 6 to plugin 26
+sending message type 6 to plugin 27
+sending message type 6 to plugin 28
+sending message type 6 to plugin 29
+sending message type 6 to plugin 30
+sending message type 6 to plugin 31
+sending message type 6 to plugin 35
+sending message type 6 to plugin 37
+sending message type 6 to plugin 39
+sending message type 6 to plugin 41
+sending message type 6 to plugin 42
+sending message type 6 to plugin 44
+sending message type 6 to plugin 45
+sending message type 6 to plugin 47
+sending message type 6 to plugin 48
+sending message type 6 to plugin 49
+sending message type 6 to plugin 50
+sending message type 6 to plugin 51
+sending message type 6 to plugin 52
+sending message type 6 to plugin 53
+sending message type 6 to plugin 54
+sending message type 6 to plugin 55
+sending message type 6 to plugin 56
+sending message type 6 to plugin 57
+sending message type 6 to plugin 59
+sending message type 6 to plugin 60
+sending message type 6 to plugin 61
+sending message type 6 to plugin 62
+sending message type 6 to plugin 63
+sending message type 6 to plugin 64
+sending message type 6 to plugin 65
+sending message type 6 to plugin 66
+sending message type 6 to plugin 69
+dispatched message.
+Reading translations from Interface\Translations\SkyUI_SE_RUSSIAN.txt...
+Reading translations from Interface\Translations\UIExtensions_RUSSIAN.txt...
+Reading translations from Interface\Translations\Extended UI_RUSSIAN.txt...
+Reading translations from Interface\Translations\RaceMenu_RUSSIAN.txt...
+Reading translations from Interface\Translations\UltimateDragons_RUSSIAN.txt...
+Reading translations from Interface\Translations\DeadlyDragons_RUSSIAN.txt...
+Reading translations from Interface\Translations\Requiem_RUSSIAN.txt...
+Reading translations from Interface\Translations\RFAB_AE_RUSSIAN.txt...
+Reading translations from Interface\Translations\MCMHelper_RUSSIAN.txt...
+Reading translations from Interface\Translations\TrueHUD_RUSSIAN.txt...
+Reading translations from Interface\Translations\3BBB_RUSSIAN.txt...
+Reading translations from Interface\Translations\Expressive Facegen Morphs_RUSSIAN.txt...
+Reading translations from Interface\Translations\XPMSE_RUSSIAN.txt...
+Reading translations from Interface\Translations\SkyrimOutfitSystem_RUSSIAN.txt...
+Reading translations from Interface\Translations\QuickLight_RUSSIAN.txt...
+Reading translations from Interface\Translations\Dismembering Framework_RUSSIAN.txt...
+dispatch message (8) to plugin listeners
+sending message type 8 to plugin 2
+sending message type 8 to plugin 7
+plugin 7 allocated 67 bytes from branch pool
+plugin 7 allocated 69 bytes from branch pool
+plugin 7 allocated 61 bytes from branch pool
+sending message type 8 to plugin 8
+sending message type 8 to plugin 10
+sending message type 8 to plugin 11
+sending message type 8 to plugin 12
+sending message type 8 to plugin 13
+sending message type 8 to plugin 14
+sending message type 8 to plugin 15
+sending message type 8 to plugin 16
+sending message type 8 to plugin 20
+sending message type 8 to plugin 22
+sending message type 8 to plugin 24
+sending message type 8 to plugin 26
+sending message type 8 to plugin 27
+sending message type 8 to plugin 28
+sending message type 8 to plugin 29
+sending message type 8 to plugin 30
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 61
+sending message type 0 to plugin 27
+dispatched message.
+sending message type 8 to plugin 31
+sending message type 8 to plugin 35
+sending message type 8 to plugin 37
+sending message type 8 to plugin 39
+sending message type 8 to plugin 41
+sending message type 8 to plugin 42
+sending message type 8 to plugin 44
+sending message type 8 to plugin 45
+sending message type 8 to plugin 47
+dispatch message (0) to plugin listeners
+sending message type 0 to plugin 61
+dispatched message.
+sending message type 8 to plugin 48
+sending message type 8 to plugin 49
+sending message type 8 to plugin 50
+sending message type 8 to plugin 51
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+plugin 51 allocated 14 bytes from branch pool
+sending message type 8 to plugin 52
+sending message type 8 to plugin 53
+sending message type 8 to plugin 54
+sending message type 8 to plugin 55
+sending message type 8 to plugin 56
+plugin 56 allocated 28 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 69 bytes from branch pool
+plugin 56 allocated 61 bytes from branch pool
+plugin 56 allocated 1024 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 1024 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 16 bytes from branch pool
+plugin 56 allocated 1024 bytes from branch pool
+plugin 56 allocated 1024 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+plugin 56 allocated 14 bytes from branch pool
+sending message type 8 to plugin 57
+plugin 57 allocated 14 bytes from branch pool
+plugin 57 allocated 14 bytes from branch pool
+sending message type 8 to plugin 59
+sending message type 8 to plugin 60
+sending message type 8 to plugin 61
+sending message type 8 to plugin 62
+sending message type 8 to plugin 63
+sending message type 8 to plugin 64
+sending message type 8 to plugin 65
+sending message type 8 to plugin 66
+sending message type 8 to plugin 69
+dispatched message.
+save name is Quicksave0_00000000_0_D090D0BBD18CD0B1D183D0B7_WhiterunWorld_030401_20250913201258_33_1
+full save path: C:\Users\User\Documents\My Games\Skyrim Special Edition\Saves\\Quicksave0_00000000_0_D090D0BBD18CD0B1D183D0B7_WhiterunWorld_030401_20250913201258_33_1.skse
+dispatch message (2) to plugin listeners
+sending message type 2 to plugin 2
+sending message type 2 to plugin 7
+sending message type 2 to plugin 8
+sending message type 2 to plugin 10
+sending message type 2 to plugin 11
+sending message type 2 to plugin 12
+sending message type 2 to plugin 13
+sending message type 2 to plugin 14
+sending message type 2 to plugin 15
+sending message type 2 to plugin 16
+sending message type 2 to plugin 20
+sending message type 2 to plugin 22
+sending message type 2 to plugin 24
+sending message type 2 to plugin 26
+sending message type 2 to plugin 27
+sending message type 2 to plugin 28
+sending message type 2 to plugin 29
+sending message type 2 to plugin 30
+sending message type 2 to plugin 31
+sending message type 2 to plugin 35
+sending message type 2 to plugin 37
+sending message type 2 to plugin 39
+sending message type 2 to plugin 41
+sending message type 2 to plugin 42
+sending message type 2 to plugin 44
+sending message type 2 to plugin 45
+sending message type 2 to plugin 47
+sending message type 2 to plugin 48
+sending message type 2 to plugin 49
+sending message type 2 to plugin 50
+sending message type 2 to plugin 51
+sending message type 2 to plugin 52
+sending message type 2 to plugin 53
+sending message type 2 to plugin 54
+sending message type 2 to plugin 55
+sending message type 2 to plugin 56
+sending message type 2 to plugin 57
+sending message type 2 to plugin 59
+sending message type 2 to plugin 60
+sending message type 2 to plugin 61
+sending message type 2 to plugin 62
+sending message type 2 to plugin 63
+sending message type 2 to plugin 64
+sending message type 2 to plugin 65
+sending message type 2 to plugin 66
+sending message type 2 to plugin 69
+dispatched message.

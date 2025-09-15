@@ -1,0 +1,9 @@
+src\main.cpp(17): [MESSAGE] ImprovementNamesCustomizedSSE v1.3.0.0
+src\main.cpp(40): [MESSAGE] ImprovementNamesCustomizedSSE loaded
+src\main.cpp(47): [MESSAGE] Settings successfully loaded
+src\SKSE\Trampoline.cpp(518): [TRAMPOLINE] Default Trampoline => 0B / 64B (00.00%)
+src\SKSE\Trampoline.cpp(518): [TRAMPOLINE] Default Trampoline => 14B / 64B (21.88%)
+src\SKSE\Trampoline.cpp(518): [TRAMPOLINE] Default Trampoline => 28B / 64B (43.75%)
+src\SKSE\Trampoline.cpp(518): [TRAMPOLINE] Default Trampoline => 42B / 64B (65.63%)
+src\SKSE\Trampoline.cpp(518): [TRAMPOLINE] Default Trampoline => 56B / 64B (87.50%)
+src\TemperFactorManager.cpp(164): [MESSAGE] Installed hooks for class TemperFactorManager

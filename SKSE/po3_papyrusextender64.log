@@ -1,0 +1,81 @@
+[21:43:00] [info] po3_PapyrusExtender v5.6.1
+[21:43:00] [info] Game version : 1-5-97-0
+[21:43:26] [info] **********FUNCTIONS***********
+[21:43:26] [info] Registered object types
+[21:43:26] [info] 	FootstepSet true
+[21:43:26] [info] 	LightingTemplate true
+[21:43:26] [info] 	Debris true
+[21:43:26] [info] 	MaterialObject true
+[21:43:26] [info] Registered activemagiceffect events
+[21:43:26] [info] Registered activemagiceffect functions
+[21:43:26] [info] Registered actor functions
+[21:43:26] [info] Registered actorbase functions
+[21:43:26] [info] Registered ammo functions
+[21:43:26] [info] Registered armor addon functions
+[21:43:26] [info] Registered alias events
+[21:43:26] [info] Registered alias functions
+[21:43:26] [info] Registered array functions
+[21:43:26] [info] Registered book functions
+[21:43:26] [info] Registered cell functions
+[21:43:26] [info] Registered debug functions
+[21:43:26] [info] Registered detection functions
+[21:43:26] [info] Registered effect shader functions
+[21:43:26] [info] Registered enchantment functions
+[21:43:26] [info] Registered form events
+[21:43:26] [info] Registered form functions
+[21:43:26] [info] Registered faction functions
+[21:43:26] [info] Registered furniture functions
+[21:43:26] [info] Registered game functions
+[21:43:26] [info] Registered graphic functions
+[21:43:26] [info] Registered hazard functions
+[21:43:26] [info] Registered leveled item functions
+[21:43:26] [info] Registered light functions
+[21:43:26] [info] Registered location functions
+[21:43:26] [info] Registered magiceffect functions
+[21:43:26] [info] Registered object reference functions
+[21:43:26] [info] Registered package functions
+[21:43:26] [info] Registered potion functions
+[21:43:26] [info] Registered projectile functions
+[21:43:26] [info] Registered quest functions
+[21:43:26] [info] Registered scroll functions
+[21:43:26] [info] Registered sound functions
+[21:43:26] [info] Registered spell functions
+[21:43:26] [info] Registered string functions
+[21:43:26] [info] Registered UI functions
+[21:43:26] [info] Registered utility functions
+[21:43:26] [info] Registered visual effect functions
+[21:43:26] [info] Registered weather functions
+[21:43:55] [info] ********SCRIPT EVENTS*********
+[21:43:55] [info] Registered struct RE::TESCellFullyLoadedEvent handler
+[21:43:55] [info] Registered struct RE::TESQuestStartStopEvent handler
+[21:43:55] [info] Registered struct RE::TESQuestStageEvent handler
+[21:43:55] [info] Registered struct RE::TESObjectLoadedEvent handler
+[21:43:55] [info] Registered struct RE::TESGrabReleaseEvent handler
+[21:43:55] [info] Registered struct RE::TESFurnitureEvent handler
+[21:43:55] [info] *********STORY EVENTS*********
+[21:43:55] [info] Registered struct RE::ActorKill::Event handler
+[21:43:55] [info] Registered struct RE::CriticalHit::Event handler
+[21:43:55] [info] Registered struct RE::DisarmedEvent::Event handler
+[21:43:55] [info] Registered struct RE::DragonSoulsGained::Event handler
+[21:43:55] [info] Registered struct RE::TESHarvestedEvent::ItemHarvested handler
+[21:43:55] [info] Registered struct RE::LevelIncrease::Event handler
+[21:43:55] [info] Registered struct RE::LocationDiscovery::Event handler
+[21:43:55] [info] Registered struct RE::ShoutAttack::Event handler
+[21:43:55] [info] Registered struct RE::SkillIncrease::Event handler
+[21:43:55] [info] Registered struct RE::SoulsTrapped::Event handler
+[21:43:55] [info] Registered struct RE::SpellsLearned::Event handler
+[21:43:55] [info] ********HOOKED EVENTS*********
+[21:43:55] [info] Hooked Fall Damage
+[21:43:55] [info] Hooked Item Crafted
+[21:43:55] [info] Hooked Book Read
+[21:43:55] [info] Hooked Actor Resurrect
+[21:43:55] [info] Hooked Actor Reanimate Start
+[21:43:55] [info] Hooked Actor Reanimate Stop
+[21:43:55] [info] Hooked Weather Change
+[21:43:55] [info] Hooked Magic Effect Apply
+[21:43:55] [info] Hooked Magic Hit
+[21:43:55] [info] Hooked Weapon Hit
+[21:43:55] [info] Hooked Fast Travel Start
+[21:43:55] [info] Installing detection hook
+[21:43:55] [info] Registered form deletion event handler
+[21:44:26] [info] Finished reverting data

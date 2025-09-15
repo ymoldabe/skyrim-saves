@@ -1,0 +1,83 @@
+Immersive Equipment Displays 1.7.4 [3f014c3e-master] [runtime 1.5.97.0]
+boost 1.83.0, JsonCpp 1.9.5, ImGui 1.90.1 WIP (19002)
+Querying SKSE interfaces..
+[Init] Loading INI..
+[Init] Creating trampolines..
+[Init] Installing task hooks..
+[Init] Creating controller..
+[Init] Setting up SKSE message handler..
+[Init] Registering papyrus functions..
+[Init] Setting up SKSE serialization handler..
+[Init] Sinking controller events..
+[Init] Installing engine extensions..
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_RemoveAllBipedParts(void)] Writing..
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_RemoveAllBipedParts(void)] OK
+[EngineExtensions] [IED::EngineExtensions::Install_REFR_GarbageCollector] Installed @0x7FF66239A0C5
+[EngineExtensions] [void __cdecl IED::EngineExtensions::Install_Actor_Resurrect(void)] Detoured Character::Resurrect @0x7FF66344DA40:0xAB
+[EngineExtensions] [IED::EngineExtensions::Install_Actor_Resurrect] Installed reanimate hook @0x7FF662424C2F
+[EngineExtensions] [void __cdecl IED::EngineExtensions::Install_Actor_3DEvents(void)] Detoured Actor::Release3D @0x7FF663445640:0x6B
+[EngineExtensions] [void __cdecl IED::EngineExtensions::Install_Actor_3DEvents(void)] Detoured Character::Release3D @0x7FF66344DA40:0x6B
+[EngineExtensions] [void __cdecl IED::EngineExtensions::Install_Actor_3DEvents(void)] Detoured PlayerCharacter::Release3D @0x7FF6634535E0:0x6B
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class Actor>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::SetBaseActorValue @0x7FF6634460C0:0x4
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class Actor>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::ModActorValue @0x7FF6634460C0:0x5
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class Actor>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::RestoreActorValue @0x7FF6634460C0:0x6
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class Character>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::SetBaseActorValue @0x7FF66344E4D0:0x4
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class Character>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::ModActorValue @0x7FF66344E4D0:0x5
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class Character>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::RestoreActorValue @0x7FF66344E4D0:0x6
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class PlayerCharacter>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::SetBaseActorValue @0x7FF663454098:0x4
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class PlayerCharacter>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::ModActorValue @0x7FF663454098:0x5
+[EngineExtensions] [void __cdecl IED::EngineExtensions::AVThunk<class PlayerCharacter>::Install(const class IAL::Address<unsigned __int64> &)] Detoured ActorValueOwner::RestoreActorValue @0x7FF663454098:0x6
+[EngineExtensions] [IED::EngineExtensions::Install_Armor_Update] Installed @0x7FF662154301
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_CreateWeaponNodes(void)] Writing..
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_CreateWeaponNodes(void)] OK
+[EngineExtensions] [IED::EngineExtensions::Install_PostLoad3DHooks] Installed reference clone 3D hook @0x7FF66207FD62
+[EngineExtensions] [IED::EngineExtensions::Install_PostLoad3DHooks] Installed player load 3D hook @0x7FF66249015E
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_SetWeapAdjAnimVar(void) const] Writing..
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_SetWeapAdjAnimVar(void) const] OK
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_WeaponAdjustDisable(void)] Writing..
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_WeaponAdjustDisable(void)] OK
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_UpdateReferenceBehaviorGraphs(void) const] Writing..
+[EngineExtensions] [Patch] [void __cdecl IED::EngineExtensions::Install_UpdateReferenceBehaviorGraphs(void) const] OK
+[EngineExtensions] [IED::EngineExtensions::Install_Lighting] Installed @0x7FF66206EA99 [TESObjectCELL_unk_178]
+[EngineExtensions] [IED::EngineExtensions::Install_Lighting] Installed @0x7FF6624A75A5 [PlayerCharacter_unk_205]
+[EngineExtensions] [IED::EngineExtensions::Install_Lighting] Installed @0x7FF66249DADC [PlayerCharacter_RefreshLights]
+[EngineExtensions] [IED::EngineExtensions::Install_Lighting] Installed @0x7FF6623C761B [Actor_Update]
+[EngineExtensions] [void __cdecl IED::EngineExtensions::Install_Lighting(void)] Detoured PlayerCharacter::UpdateRefLight @0x7FF6634535E0:0x55
+[Init] Initializing render driver..
+[Init] Installing priority input hook..
+[Init] Initializing UI driver..
+[Init] Graphical user interface enabled
+[Init] Initializing controller input handlers..
+[Init] Early initialization done
+Loaded, trampolines: branch:[236/336] codegen:[130/384] IAL:[43 ms]
+[Controller] Found SDS interface [SimpleDualSheath 1.5.6, interface ver: 1]
+[Render] IED::Drivers::Render::InitializeD3D: Sending event
+[StyleProfileManager] Loaded 14 profile(s)
+[UI] ImGui initialized
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ExtraGearNodes\00200_VanillaGear.json' [10]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ExtraGearNodes\00203_VanillaGearExtra.json' [32]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ExtraGearNodes\00205_2HLeft.json' [2]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ExtraGearNodes\00205_DaggerBack.json' [2]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ExtraGearNodes\00215_Instruments.json' [2]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ExtraGearNodes\00215_MiscItems.json' [3]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ConvertNodes2\Vanilla1p.json' [1]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ConvertNodes2\VanillaFemale.json' [1]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\SkeletonExtensions\ConvertNodes2\VanillaMale.json' [1]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\NodeMonitor\Default.json' [5]
+[NodeOverrideData] IED::NodeOverrideData::LoadEntryList: loaded 'Data\SKSE\Plugins\IED\AdditionalCMENodes\Default.json' [1]
+[Init] Detected language: 'RUSSIAN'
+[LocalizationDataManager] Loaded string table: 'English' [1204]
+[LocalizationDataManager] 1 string table(s) loaded
+[ProfileManagerSlot] Loaded 1 profile(s)
+[ProfileManagerCustom] Loaded 5 profile(s)
+[ProfileManagerNodeOverride] Loaded 1 profile(s)
+[ProfileManagerFormFilter] Loaded 1 profile(s)
+[ProfileManagerVariables] Loaded 0 profile(s)
+[ModelDataManager] Loaded 1 profile(s)
+[ProfileManagerKeybind] Loaded 0 profile(s)
+[Init] Loaded plugins: 72, light: 84 [156 total]
+<ERROR> [Controller] Couldn't extract animation info: Data\Scripts\FNIS_aa2.pex: Не удается найти указанный файл.
+[Controller] ODB: background load: 1
+[Controller] OM: background clone (player/npc): 2 / 2
+[Controller] Data loaded, entered running state
+[Controller] Reverting..

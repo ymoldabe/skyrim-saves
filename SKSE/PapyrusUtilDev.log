@@ -1,0 +1,15 @@
+Loading Version: 39
+Init...
+Plugin::InitPlugin() - 1
+-done
+Registering functions...
+-done
+Storage Reverting...
+	 - Mod List
+	 - StorageUtil: Values
+	 - StorageUtil: Lists
+	 - Package Overrides
+	 - JSON Files
+	 - Re-Init
+Done!
+
